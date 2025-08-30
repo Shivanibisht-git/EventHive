@@ -12,7 +12,7 @@ const QRScanner = () => {
 
   const handleValidate = async (id) => {
     try {
-      const data = await validateTicket(id);
+      const data = await validateTicket(id); 
       setStatus(data.status);
       setError(null);
     } catch (errMsg) {
